@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                charges   R-squared:                       0.039
+Model:                            OLS   Adj. R-squared:                  0.039
+Method:                 Least Squares   F-statistic:                     54.71
+Date:                Wed, 12 Aug 2026   Prob (F-statistic):           2.46e-13
+Time:                        23:01:20   Log-Likelihood:                -14451.
+No. Observations:                1338   AIC:                         2.891e+04
+Df Residuals:                    1336   BIC:                         2.892e+04
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const       1192.9372   1664.802      0.717      0.474   -2072.974    4458.849
+bmi          393.8730     53.251      7.397      0.000     289.409     498.337
+==============================================================================
+Omnibus:                      261.030   Durbin-Watson:                   1.983
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              431.091
+Skew:                           1.297   Prob(JB):                     2.45e-94
+Kurtosis:                       4.004   Cond. No.                         160.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

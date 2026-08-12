@@ -23,9 +23,11 @@ plt.savefig("correlation_pairplot.png")
 
 #The most correlated features against charges is age and BMI
 #Using BMI for the analysis
-X=df["bmi"]
-y=df["Charges"]
+X=sm.add_constant(df["bmi"])
+y=df["charges"]
 model=sm.OLS(y,X).fit()
+print(model.summary())
+res=model.summary().as_text()
 
-
-
+with open("Regression.txt", "w") as f:
+    f.write(res)
