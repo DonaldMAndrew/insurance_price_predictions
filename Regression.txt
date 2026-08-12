@@ -4,7 +4,7 @@ Dep. Variable:                charges   R-squared:                       0.039
 Model:                            OLS   Adj. R-squared:                  0.039
 Method:                 Least Squares   F-statistic:                     54.71
 Date:                Wed, 12 Aug 2026   Prob (F-statistic):           2.46e-13
-Time:                        23:01:20   Log-Likelihood:                -14451.
+Time:                        23:19:19   Log-Likelihood:                -14451.
 No. Observations:                1338   AIC:                         2.891e+04
 Df Residuals:                    1336   BIC:                         2.892e+04
 Df Model:                           1                                         
